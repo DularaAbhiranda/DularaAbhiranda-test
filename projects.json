@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Network Monitoring (Ansible)",
+    "repo": "DularaAbhiranda/Network-Monitoring-using-Ansible",
+    "description": "Ansible playbooks to monitor CPU, memory, and network interfaces on Ubuntu hosts",
+    "tags": ["Ansible", "Networking", "Monitoring"]
+  },
+  {
+    "name": "CV Skill Extractor",
+    "repo": "DularaAbhiranda/CV-Skill-Extractor",
+    "description": "Python + OCR tool that automates extracting and visualizing skills from CVs",
+    "tags": ["Python", "OCR"]
+  },
+  {
+    "name": "Squid Proxy Setup",
+    "repo": "DularaAbhiranda/squid-proxy-6.12-setup",
+    "description": "Step-by-step guide and automation scripts for Squid Proxy 6.12 on CentOS Stream 9",
+    "tags": ["Linux", "Networking", "Security"]
+  },
+  {
+    "name": "TechSolution Web Page",
+    "repo": "DularaAbhiranda/TechSolution-Web-Page",
+    "description": "A responsive e-commerce website built with HTML, CSS and JS",
+    "tags": ["HTML", "CSS", "JavaScript"]
+  }
+]
